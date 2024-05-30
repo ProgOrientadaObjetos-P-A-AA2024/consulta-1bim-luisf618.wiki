@@ -45,3 +45,7 @@ Ahora, ¿por qué esta peculiaridad puede ser emocionante? Imagina que tienes da
 A diferencia de las listas, las tuplas son como cofres encantados. En términos más formales, una tupla es una estructura de datos similar a una lista, pero con una distinción fundamental: ¡son inmutables! ¿Qué significa eso? Pues bien, una vez que colocas algo valioso en tu cofre (tupla), no puedes cambiar ni añadir más tesoros. Es como sellar un pacto mágico que preserva la integridad de los elementos contenidos.
 
 Ahora, ¿por qué esta peculiaridad puede ser emocionante? Imagina que tienes datos críticos que no deberían alterarse accidentalmente. Las tuplas ofrecen una garantía de seguridad al proporcionar una capa adicional de inmutabilidad. Así, cuando necesitas preservar la integridad de ciertos datos, las tuplas entran en acción.
+# Referencias
+González, J. D. M. (2021, 2 junio). Listas (arreglos o vectores). https://www.programarya.com/Cursos/Python/estructuras-de-datos/listas
+Maldonado, R. (2024, 10 abril). Cómo definir un constructor en Python. KeepCoding Bootcamps. https://keepcoding.io/blog/como-definir-un-constructor-en-python/
+Qué son las clases en Python, para qué sirven y cómo funcionan. (2023, 26 abril). HubSpot. https://blog.hubspot.es/website/clases-python
